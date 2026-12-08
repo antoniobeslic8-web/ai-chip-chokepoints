@@ -183,15 +183,15 @@ a{color:var(--fab)}
 
 <section class="col">
   <h2>What to research next</h2>
-  <p class="muted">37 links have no source saying whether the customer could switch supplier. Each one was resolved both ways and every shutdown re-run, to see which answers would move the results most. These are the links worth researching first.</p>
-  <p>The biggest open question is what TSMC can substitute: 9 of its supplier links have unknown alternatives, and each one alone decides whether 5 more companies get stuck.</p>
+  <p class="muted">For 37 supplier relationships, I couldn't find a source saying whether the buyer could switch to someone else. I tried each one both ways (yes, it could; no, it couldn't) and re-ran every shutdown. These are the questions whose answer changes the results the most.</p>
+  <p>The biggest unknown is TSMC: for 9 of its suppliers, I don't know whether it has a backup. Each answer alone decides whether 5 more companies get stuck.</p>
   <div class="tablewrap"><table>
-    <thead><tr><th>Link</th><th>Product or suppliers</th><th>Companies at stake</th><th>Largest example</th></tr></thead>
-    <tbody><tr><td>9 suppliers → TSMC</td><td><span class="muted">Ibiden, Entegris, FormFactor, BE Semiconductor, DISCO, Ebara, Fujimi, Kokusai Electric, Resonac</span></td><td class="num">+5 each</td><td>Ibiden stops: 8 stuck if no alternative, 3 if one exists</td></tr>
-<tr><td>ASML → SMIC</td><td>DUV lithography scanners (EUV barred by export controls)</td><td class="num">+4</td><td>ASML stops: 15 stuck if no alternative, 11 if one exists</td></tr>
-<tr><td>SMIC → Huawei</td><td>N+2 (7nm-class) wafers (Ascend 910C)</td><td class="num">+3</td><td>ASML stops: 15 stuck if no alternative, 12 if one exists</td></tr>
-<tr><td>Hanmi Semiconductor → Micron</td><td>HBM TC bonders</td><td class="num">+3</td><td>South Korea stops: 4 stuck if no alternative, 1 if one exists</td></tr>
-<tr><td>3 suppliers → Samsung</td><td><span class="muted">Ibiden, Kokusai Electric, Micronics Japan</span></td><td class="num">+2 each</td><td>Ajinomoto stops: 14 stuck if no alternative, 12 if one exists</td></tr></tbody>
+    <thead><tr><th>The question</th><th>Why it matters</th></tr></thead>
+    <tbody><tr><td>Could <b>TSMC</b> replace any of these 9 suppliers? <span class="muted">Ibiden, Entegris, FormFactor, BE Semiconductor, DISCO, Ebara, Fujimi, Kokusai Electric, Resonac</span></td><td>If Ibiden stopped: <b>8</b> companies stuck if the answer is no, <b>3</b> if yes.</td></tr>
+<tr><td>Could <b>SMIC</b> replace <b>ASML</b> for DUV lithography scanners (EUV barred by export controls)?</td><td>If ASML stopped: <b>15</b> companies stuck if the answer is no, <b>11</b> if yes.</td></tr>
+<tr><td>Could <b>Huawei</b> replace <b>SMIC</b> for N+2 (7nm-class) wafers (Ascend 910C)?</td><td>If ASML stopped: <b>15</b> companies stuck if the answer is no, <b>12</b> if yes.</td></tr>
+<tr><td>Could <b>Micron</b> replace <b>Hanmi Semiconductor</b> for HBM TC bonders?</td><td>If South Korea stopped: <b>4</b> companies stuck if the answer is no, <b>1</b> if yes.</td></tr>
+<tr><td>Could <b>Samsung</b> replace any of these 3 suppliers? <span class="muted">Ibiden, Kokusai Electric, Micronics Japan</span></td><td>If Ajinomoto stopped: <b>14</b> companies stuck if the answer is no, <b>12</b> if yes.</td></tr></tbody>
   </table></div>
   <p class="muted" style="margin-top:12px">Computed by <code>src/unknowns.py</code>; the full list is in <code>outputs/unknowns.csv</code>.</p>
 </section>
